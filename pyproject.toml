@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comm-lab"
+version = "0.1.0"
+description = "Dependency-free digital and analog communication simulation: modulation, AWGN, BER, and DFT spectra."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Emir Erdemir" }]
+keywords = [
+    "communications",
+    "modulation",
+    "awgn",
+    "ber",
+    "dft",
+    "dsp",
+    "simulation",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+comm-lab = "comm_lab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/emirerdemir1/comm-lab"
+
+[tool.setuptools]
+packages = ["comm_lab"]
